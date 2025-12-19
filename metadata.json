@@ -1,0 +1,7 @@
+{
+  "name": "CHAMAITAI COFFEE - Online Ordering",
+  "description": "A cozy, minimal coffee shop ordering platform featuring a mobile-first design, seamless checkout with PromptPay slip upload, and a robust admin dashboard for order management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
